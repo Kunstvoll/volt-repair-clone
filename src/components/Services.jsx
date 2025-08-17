@@ -7,44 +7,50 @@ const Services = () => {
     {
       id: 1,
       title: 'iPhone Repair',
-      description: 'Screen replacement, battery replacement, water damage repair, and more',
+      description: 'Expert iPhone repairs with genuine parts and fast turnaround',
       icon: '📱',
-      features: ['Screen Repair', 'Battery Replacement', 'Water Damage', 'Camera Issues']
+      color: '#007AFF',
+      features: ['Screen Replacement', 'Battery Service', 'Water Damage', 'Camera Fix']
     },
     {
       id: 2,
       title: 'iPad Repair',
-      description: 'Professional iPad repair services for all models',
+      description: 'Professional iPad services for all models and generations',
       icon: '📟',
-      features: ['Screen Replacement', 'Charging Port', 'Home Button', 'Software Issues']
+      color: '#5856D6',
+      features: ['Display Repair', 'Charging Issues', 'Home Button', 'Software']
     },
     {
       id: 3,
       title: 'MacBook Repair',
-      description: 'Complete MacBook repair and maintenance services',
+      description: 'Complete MacBook solutions from hardware to software',
       icon: '💻',
-      features: ['Keyboard Repair', 'Screen Issues', 'Logic Board', 'Data Recovery']
+      color: '#FF9500',
+      features: ['Keyboard Issues', 'Screen Problems', 'Logic Board', 'Data Recovery']
     },
     {
       id: 4,
       title: 'Smartphone Repair',
-      description: 'Repair services for Samsung, Google, and other Android devices',
+      description: 'All Android brands including Samsung, Google, and more',
       icon: '📲',
-      features: ['All Brands', 'Fast Service', 'Quality Parts', 'Data Protection']
+      color: '#34C759',
+      features: ['Multi-Brand Support', 'Quick Service', 'Quality Parts', 'Data Safety']
     },
     {
       id: 5,
       title: 'Tablet Repair',
-      description: 'Professional tablet repair for all major brands',
+      description: 'Comprehensive tablet repair for all major manufacturers',
       icon: '📊',
-      features: ['Touch Screen', 'Battery Issues', 'Charging Port', 'Software Fix']
+      color: '#FF3B30',
+      features: ['Touch Screen', 'Battery Issues', 'Port Problems', 'System Fix']
     },
     {
       id: 6,
       title: 'Game Console Repair',
-      description: 'PlayStation, Xbox, Nintendo Switch repair services',
+      description: 'PlayStation, Xbox, and Nintendo Switch specialists',
       icon: '🎮',
-      features: ['Controller Fix', 'System Issues', 'HDMI Problems', 'Cooling System']
+      color: '#AF52DE',
+      features: ['Controller Repair', 'System Issues', 'HDMI Problems', 'Cooling']
     }
   ]
 
@@ -52,8 +58,9 @@ const Services = () => {
     <section id="services" className="services">
       <div className="services-container">
         <div className="services-header">
-          <h2>Our Repair Services</h2>
-          <p>Professional device repair with quality guaranteed</p>
+          <div className="section-badge">Our Services</div>
+          <h2>What We Fix</h2>
+          <p>Professional repair services for all your digital devices</p>
         </div>
         
         <div className="services-grid">
@@ -70,19 +77,35 @@ const Services = () => {
             };
             
             return (
-              <div key={service.id} className="service-card">
-                <div className="service-icon">{service.icon}</div>
+              <div key={service.id} className="service-card" style={{'--accent-color': service.color}}>
+                <div className="service-header">
+                  <div className="service-icon">{service.icon}</div>
+                  <div className="service-badge">Popular</div>
+                </div>
                 <h3 className="service-title">{service.title}</h3>
                 <p className="service-description">{service.description}</p>
-                <ul className="service-features">
-                  {service.features.map((feature, index) => (
-                    <li key={index}>{feature}</li>
+                <div className="service-features">
+                  {service.features.slice(0, 3).map((feature, index) => (
+                    <div key={index} className="feature-tag">{feature}</div>
                   ))}
-                </ul>
-                <Link to={getServiceLink(service.title)} className="service-btn">Learn More</Link>
+                </div>
+                <Link to={getServiceLink(service.title)} className="service-btn">
+                  Learn More
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </Link>
               </div>
             );
           })}
+        </div>
+        
+        <div className="services-cta">
+          <div className="cta-content">
+            <h3>Need a Custom Repair?</h3>
+            <p>Don't see your device listed? Contact us for a personalized solution</p>
+            <Link to="/contact" className="btn btn-outline">Get Custom Quote</Link>
+          </div>
         </div>
       </div>
     </section>

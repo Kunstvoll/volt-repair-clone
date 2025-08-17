@@ -29,49 +29,59 @@ const Contact = () => {
     <section id="contact" className="contact">
       <div className="contact-container">
         <div className="contact-header">
-          <h2>Get In Touch</h2>
-          <p>Ready to repair your device? Contact us for a free quote!</p>
+          <div className="section-badge">Contact Us</div>
+          <h2>Ready to Fix Your Device?</h2>
+          <p>Get a free quote and let our experts bring your device back to life</p>
         </div>
         
         <div className="contact-content">
           <div className="contact-info">
-            <div className="info-item">
+            <div className="info-card">
               <div className="info-icon">📍</div>
               <div className="info-content">
-                <h3>Location</h3>
+                <h3>Visit Our Shop</h3>
                 <p>Brussels, Belgium</p>
+                <span className="info-subtitle">Drop by for a quick assessment</span>
               </div>
             </div>
             
-            <div className="info-item">
+            <div className="info-card">
               <div className="info-icon">📞</div>
               <div className="info-content">
-                <h3>Phone</h3>
+                <h3>Call Us</h3>
                 <p>+32 XXX XX XX XX</p>
+                <span className="info-subtitle">Available during business hours</span>
               </div>
             </div>
             
-            <div className="info-item">
+            <div className="info-card">
               <div className="info-icon">✉️</div>
               <div className="info-content">
-                <h3>Email</h3>
+                <h3>Email Us</h3>
                 <p>info@voltrepair.be</p>
+                <span className="info-subtitle">We reply within 2 hours</span>
               </div>
             </div>
             
-            <div className="info-item">
+            <div className="info-card">
               <div className="info-icon">🕒</div>
               <div className="info-content">
-                <h3>Hours</h3>
+                <h3>Business Hours</h3>
                 <p>Mon-Fri: 9AM-6PM<br/>Sat: 10AM-4PM</p>
+                <span className="info-subtitle">Emergency repairs available</span>
               </div>
             </div>
           </div>
           
           <form className="contact-form" onSubmit={handleSubmit}>
+            <div className="form-header">
+              <h3>Get Your Free Quote</h3>
+              <p>Fill out the form below and we'll get back to you ASAP</p>
+            </div>
+            
             <div className="form-row">
               <div className="form-group">
-                <label htmlFor="name">Name</label>
+                <label htmlFor="name">Full Name *</label>
                 <input
                   type="text"
                   id="name"
@@ -79,11 +89,12 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
+                  placeholder="Enter your full name"
                 />
               </div>
               
               <div className="form-group">
-                <label htmlFor="email">Email</label>
+                <label htmlFor="email">Email Address *</label>
                 <input
                   type="email"
                   id="email"
@@ -91,24 +102,26 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
+                  placeholder="Enter your email"
                 />
               </div>
             </div>
             
             <div className="form-row">
               <div className="form-group">
-                <label htmlFor="phone">Phone</label>
+                <label htmlFor="phone">Phone Number</label>
                 <input
                   type="tel"
                   id="phone"
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
+                  placeholder="Enter your phone number"
                 />
               </div>
               
               <div className="form-group">
-                <label htmlFor="device">Device Type</label>
+                <label htmlFor="device">Device Type *</label>
                 <select
                   id="device"
                   name="device"
@@ -116,7 +129,7 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                 >
-                  <option value="">Select Device</option>
+                  <option value="">Select your device</option>
                   <option value="iphone">iPhone</option>
                   <option value="ipad">iPad</option>
                   <option value="macbook">MacBook</option>
@@ -129,14 +142,15 @@ const Contact = () => {
             </div>
             
             <div className="form-group">
-              <label htmlFor="issue">What's the issue?</label>
+              <label htmlFor="issue">What's the issue? *</label>
               <input
                 type="text"
                 id="issue"
                 name="issue"
                 value={formData.issue}
                 onChange={handleChange}
-                placeholder="e.g., Cracked screen, Battery issues, etc."
+                placeholder="e.g., Cracked screen, Battery issues, Water damage..."
+                required
               />
             </div>
             
@@ -148,11 +162,16 @@ const Contact = () => {
                 value={formData.message}
                 onChange={handleChange}
                 rows="4"
-                placeholder="Tell us more about the issue..."
+                placeholder="Tell us more about the issue, any specific symptoms, or questions you have..."
               ></textarea>
             </div>
             
-            <button type="submit" className="submit-btn">Send Message</button>
+            <button type="submit" className="submit-btn">
+              <span>Send Message</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </button>
           </form>
         </div>
       </div>

@@ -7,64 +7,76 @@ const About = () => {
       <div className="about-container">
         <div className="about-content">
           <div className="about-text">
-            <h2>Why Choose Volt Repair Shop?</h2>
-            <p>
-              At Volt Repair Shop, we specialize in professional device repair services with over 10 years 
-              of experience in the industry. Our expert technicians use only high-quality parts and provide 
-              fast, reliable repairs with warranty coverage.
+            <div className="section-badge">Why Choose Us</div>
+            <h2>Trusted by Thousands of Happy Customers</h2>
+            <p className="about-lead">
+              We're not just another repair shop. We're your device's best friend when things go wrong. 
+              With over a decade of experience, we've fixed everything from cracked screens to complex motherboard issues.
             </p>
             
             <div className="about-features">
               <div className="feature-item">
                 <div className="feature-icon">⚡</div>
                 <div className="feature-content">
-                  <h3>Fast Turnaround</h3>
-                  <p>Most repairs completed within 24-48 hours</p>
+                  <h3>Lightning Fast</h3>
+                  <p>Most repairs completed same-day or within 24 hours</p>
                 </div>
               </div>
               
               <div className="feature-item">
                 <div className="feature-icon">🛡️</div>
                 <div className="feature-content">
-                  <h3>Quality Guarantee</h3>
-                  <p>All repairs come with 90-day warranty</p>
+                  <h3>Warranty Guaranteed</h3>
+                  <p>90-day warranty on all repairs and parts</p>
                 </div>
               </div>
               
               <div className="feature-item">
                 <div className="feature-icon">💎</div>
                 <div className="feature-content">
-                  <h3>Premium Parts</h3>
-                  <p>We use only high-quality replacement parts</p>
+                  <h3>Premium Quality</h3>
+                  <p>Only genuine and high-quality replacement parts</p>
                 </div>
               </div>
               
               <div className="feature-item">
                 <div className="feature-icon">🔧</div>
                 <div className="feature-content">
-                  <h3>Expert Technicians</h3>
-                  <p>Certified professionals with years of experience</p>
+                  <h3>Expert Team</h3>
+                  <p>Certified technicians with years of experience</p>
                 </div>
               </div>
             </div>
           </div>
           
-          <div className="about-stats">
-            <div className="stat-item">
-              <div className="stat-number">10,000+</div>
-              <div className="stat-label">Devices Repaired</div>
+          <div className="about-visual">
+            <div className="stats-grid">
+              <div className="stat-card">
+                <div className="stat-icon">📱</div>
+                <div className="stat-number">10,000+</div>
+                <div className="stat-label">Devices Fixed</div>
+              </div>
+              <div className="stat-card">
+                <div className="stat-icon">⭐</div>
+                <div className="stat-number">4.9</div>
+                <div className="stat-label">Customer Rating</div>
+              </div>
+              <div className="stat-card">
+                <div className="stat-icon">⏰</div>
+                <div className="stat-number">24h</div>
+                <div className="stat-label">Average Turnaround</div>
+              </div>
+              <div className="stat-card">
+                <div className="stat-icon">🎯</div>
+                <div className="stat-number">99%</div>
+                <div className="stat-label">Success Rate</div>
+              </div>
             </div>
-            <div className="stat-item">
-              <div className="stat-number">10+</div>
-              <div className="stat-label">Years Experience</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">24/7</div>
-              <div className="stat-label">Support Available</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">90 Days</div>
-              <div className="stat-label">Warranty Period</div>
+            
+            <div className="trust-badges">
+              <div className="badge">🔒 Secure</div>
+              <div className="badge">💯 Reliable</div>
+              <div className="badge">🚀 Fast</div>
             </div>
           </div>
         </div>
