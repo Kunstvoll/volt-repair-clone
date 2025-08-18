@@ -10,7 +10,7 @@ const Footer = () => {
           <div className="footer-section">
             <div className="footer-logo">
               <img 
-                src="/logo.webp" 
+                src="/volt-repair-clone/logo.webp" 
                 alt="Volt Repair Shop"
                 className="footer-logo-img"
               />

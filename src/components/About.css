@@ -57,9 +57,10 @@
 
 .about-lead {
   font-size: 1.25rem;
-  color: #4a5568;
+  color: #2d3748;
   line-height: 1.7;
   margin-bottom: 3rem;
+  font-weight: 500;
 }
 
 .about-features {
@@ -96,9 +97,10 @@
 }
 
 .feature-content p {
-  color: #4a5568;
+  color: #2d3748;
   line-height: 1.6;
   font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .about-visual {

@@ -54,10 +54,11 @@
 
 .services-header p {
   font-size: 1.25rem;
-  color: #4a5568;
+  color: #2d3748;
   max-width: 600px;
   margin: 0 auto;
   line-height: 1.6;
+  font-weight: 500;
 }
 
 /* Services Grid */
@@ -319,9 +320,10 @@
 
 .services-grid-section h2 {
   text-align: center;
-  color: #333;
+  color: #1a1a1a;
   margin-bottom: 3rem;
   font-size: 2.5rem;
+  font-weight: 700;
 }
 
 .service-price {
@@ -338,9 +340,10 @@
 
 .supported-models h2 {
   text-align: center;
-  color: #333;
+  color: #1a1a1a;
   margin-bottom: 3rem;
   font-size: 2rem;
+  font-weight: 700;
 }
 
 .models-grid {
@@ -357,7 +360,7 @@
   border-radius: 8px;
   text-align: center;
   font-weight: 500;
-  color: #333;
+  color: #1a1a1a;
   border: 2px solid transparent;
   transition: all 0.3s ease;
 }
@@ -375,9 +378,10 @@
 
 .why-choose-us h2 {
   text-align: center;
-  color: #333;
+  color: #1a1a1a;
   margin-bottom: 3rem;
   font-size: 2rem;
+  font-weight: 700;
 }
 
 .benefits-grid {
@@ -395,14 +399,16 @@
 }
 
 .benefit h3 {
-  color: #333;
+  color: #1a1a1a;
   margin-bottom: 1rem;
   font-size: 1.25rem;
+  font-weight: 700;
 }
 
 .benefit p {
-  color: #666;
+  color: #2d3748;
   line-height: 1.6;
+  font-weight: 500;
 }
 
 .cta-section {

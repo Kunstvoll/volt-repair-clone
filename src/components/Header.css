@@ -19,12 +19,14 @@
   align-items: center;
   justify-content: space-between;
   height: 80px;
+  gap: 2rem;
 }
 
 /* Logo */
 .logo {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .logo a {
@@ -38,7 +40,8 @@
 .logo-img {
   width: 50px;
   height: 50px;
-  margin-right: 10px;
+  object-fit: contain;
+  display: block;
 }
 
 .logo-text {
@@ -48,13 +51,16 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  white-space: nowrap;
 }
 
 /* Navigation */
 .nav {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
+  flex: 1;
+  justify-content: center;
 }
 
 .nav-item {
@@ -73,6 +79,7 @@
   border-radius: 8px;
   transition: all 0.3s ease;
   position: relative;
+  white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -82,6 +89,7 @@
 
 .nav-link svg {
   transition: transform 0.3s ease;
+  flex-shrink: 0;
 }
 
 .dropdown:hover .nav-link svg {
@@ -132,6 +140,7 @@
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-shrink: 0;
 }
 
 .contact-btn {
@@ -147,6 +156,9 @@
   font-size: 0.9rem;
   transition: all 0.3s ease;
   box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
 }
 
 .contact-btn:hover {
@@ -180,9 +192,21 @@
 }
 
 /* Mobile Styles */
+@media (max-width: 1024px) {
+  .nav {
+    gap: 1rem;
+  }
+  
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
 @media (max-width: 768px) {
   .header-container {
     padding: 0 1rem;
+    gap: 1rem;
   }
   
   .nav {
@@ -248,5 +272,28 @@
   .logo-img {
     width: 40px;
     height: 40px;
+  }
+  
+  .contact-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-text {
+    display: none;
+  }
+  
+  .contact-btn span {
+    display: none;
+  }
+  
+  .contact-btn {
+    padding: 0.6rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    justify-content: center;
   }
 }

@@ -54,10 +54,11 @@
 
 .contact-header p {
   font-size: 1.25rem;
-  color: #4a5568;
+  color: #2d3748;
   max-width: 600px;
   margin: 0 auto;
   line-height: 1.6;
+  font-weight: 500;
 }
 
 /* Contact Content */
@@ -124,14 +125,14 @@
 }
 
 .info-content p {
-  color: #667eea;
+  color: #4a5568;
   font-weight: 600;
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
 }
 
 .info-subtitle {
-  color: #4a5568;
+  color: #2d3748;
   font-size: 0.9rem;
   font-weight: 500;
   line-height: 1.4;
@@ -165,8 +166,9 @@
 }
 
 .form-header p {
-  color: #4a5568;
+  color: #2d3748;
   font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .form-row {
@@ -212,7 +214,7 @@
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: #a0aec0;
+  color: #718096;
 }
 
 .form-group textarea {

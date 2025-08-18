@@ -15,7 +15,7 @@ const Header = () => {
         <div className="logo">
           <Link to="/">
             <img 
-              src="/logo.webp" 
+              src="/volt-repair-clone/logo.webp" 
               alt="Volt Repair Shop"
               className="logo-img"
             />
