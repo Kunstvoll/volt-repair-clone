@@ -48,6 +48,12 @@ main {
   overflow-x: hidden;
 }
 
+/* Ensure all content stays within bounds */
+section, .container, div {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 /* Common Button Styles */
 .btn {
   display: inline-block;
