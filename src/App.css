@@ -16,7 +16,6 @@ body {
   line-height: 1.6;
   color: #1a1a1a;
   scroll-behavior: smooth;
-  padding-top: 0;
   min-height: 100vh;
   position: relative;
 }
@@ -33,16 +32,15 @@ body {
 
 main {
   flex: 1;
-  margin-top: 0;
   width: 100%;
   margin: 0;
   padding: 0;
 }
 
-/* Ensure main content is properly contained */
-main > * {
+/* Ensure all elements flow together naturally */
+.header, main, .footer {
   width: 100%;
-  max-width: 100%;
+  position: relative;
 }
 
 /* Common Button Styles */
