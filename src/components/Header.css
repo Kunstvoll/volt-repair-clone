@@ -11,6 +11,9 @@
   transition: all 0.3s ease;
   width: 100%;
   overflow: hidden;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
 }
 
 .header-container {
@@ -23,6 +26,9 @@
   height: 80px;
   gap: 1rem;
   position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 /* Logo */
@@ -31,6 +37,7 @@
   align-items: center;
   flex-shrink: 0;
   min-width: 0;
+  overflow: hidden;
 }
 
 .logo a {
@@ -39,6 +46,7 @@
   gap: 0.75rem;
   text-decoration: none;
   color: #1a1a1a;
+  overflow: hidden;
 }
 
 .logo-img {
@@ -152,6 +160,7 @@
   gap: 1rem;
   flex-shrink: 0;
   min-width: 0;
+  overflow: hidden;
 }
 
 .contact-btn {
@@ -172,6 +181,7 @@
   cursor: pointer;
   flex-shrink: 0;
   max-width: 100%;
+  overflow: hidden;
 }
 
 .contact-btn:hover {
@@ -266,6 +276,7 @@
     width: 100%;
     max-height: calc(100vh - 80px);
     overflow-y: auto;
+    overflow-x: hidden;
   }
   
   .nav-open {
