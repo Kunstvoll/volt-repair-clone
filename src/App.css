@@ -39,6 +39,12 @@ main {
   padding: 0;
 }
 
+/* Ensure main content is properly contained */
+main > * {
+  width: 100%;
+  max-width: 100%;
+}
+
 /* Common Button Styles */
 .btn {
   display: inline-block;
